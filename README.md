@@ -1,8 +1,12 @@
-# KAYOS Intelligence
+<p align="center">
+  <img src="./logo_kayos.png" alt="KAYOS official logo" width="220" />
+</p>
 
-**Governed artificial intelligence, software engineering and sovereign computing.**
+<h1 align="center">KAYOS Intelligence</h1>
 
-[Português](#português) • [English](#english)
+<p align="center"><strong>Governed artificial intelligence, software engineering and sovereign computing.</strong></p>
+
+<p align="center"><a href="#português">Português</a> · <a href="#english">English</a></p>
 
 ---
 
