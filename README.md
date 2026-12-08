@@ -1,99 +1,129 @@
 # KAYOS Intelligence
 
-**Engenharia de software, inteligência artificial governada e computação soberana.**
+**Governed artificial intelligence, software engineering and sovereign computing.**
 
-[Português](#português) · [English](#english)
+[Português](#português) • [English](#english)
+
+---
 
 ## Português
 
-### Visão institucional
+### Identidade institucional
 
-A Engenharia KAYOS é uma iniciativa independente de pesquisa e desenvolvimento tecnológico dedicada à construção de sistemas computacionais integrados, auditáveis e governáveis.
+A **Engenharia KAYOS** é uma iniciativa independente de pesquisa e desenvolvimento dedicada à construção de sistemas computacionais **integrados, auditáveis, governáveis e soberanos**.
 
-Sua missão é investigar e desenvolver tecnologias que ampliem a autonomia computacional sem renunciar à supervisão humana, à segurança e à responsabilidade técnica.
+Seu objetivo é desenvolver tecnologia com autonomia computacional controlada, supervisão humana, segurança técnica e responsabilidade arquitetural.
 
-### Ecossistema
+### Áreas de atuação
 
-| Projeto | Área de atuação |
+- Inteligência artificial governada
+- Engenharia de software
+- Computação soberana
+- Criptografia aplicada
+- Infraestrutura de dados
+- Pesquisa científica e computacional
+
+### Ecossistema KAYOS
+
+| Projeto | Finalidade |
 | --- | --- |
-| KayosCode | Engenharia de software e agentes de desenvolvimento |
-| KayosQL | Infraestrutura e persistência de dados |
-| KayosCrypto | Criptografia e confiança computacional |
-| KayosOS | Sistemas operacionais e infraestrutura computacional |
-| K4YOS | Pesquisa e desenvolvimento em inteligência artificial |
-| KayosNet | Redes e sistemas distribuídos |
-| KayosEarth | Tecnologias e informação geoespacial |
-
-Arquitetura conceitual: inteligência e aplicações, execução governada, infraestrutura de dados e segurança. A integração entre essas áreas é orientada por contratos, fronteiras de responsabilidade e evidências verificáveis.
+| **KayosCode** | Engenharia de software e agentes de desenvolvimento |
+| **KayosQL** | Persistência e infraestrutura de dados |
+| **KayosCrypto** | Criptografia, confiança computacional e autoridade |
+| **KayosOS** | Sistemas operacionais e infraestrutura computacional |
+| **K4YOS** | Pesquisa e desenvolvimento em inteligência artificial |
+| **KayosNet** | Redes, comunicação e sistemas distribuídos |
+| **KayosEarth** | Tecnologias geoespaciais e informação territorial |
 
 ### Princípios de engenharia
 
-- Supervisão humana e autonomia controlada.
-- Segurança e privacidade por concepção.
-- Modularidade, interoperabilidade e redução de complexidade desnecessária.
-- Rastreabilidade, testes e validação baseada em evidências.
-- Soberania computacional e controle sobre dados e infraestrutura.
+- Supervisão humana e autonomia controlada
+- Segurança e privacidade por concepção
+- Modularidade e fronteiras arquiteturais claras
+- Evidência verificável, testes e rastreabilidade
+- Soberania sobre dados, execução e infraestrutura
 
 ### Pesquisa e desenvolvimento
 
-As linhas de investigação incluem agentes de IA governados, arquitetura de software, sistemas distribuídos, criptografia aplicada e métodos matemáticos e computacionais.
+As linhas de investigação da KAYOS incluem:
 
-Python, TypeScript, Linux e Git integram o conjunto de tecnologias utilizadas no ecossistema.
+- agentes de IA governados;
+- arquitetura de software;
+- sistemas distribuídos;
+- criptografia aplicada;
+- métodos matemáticos e computacionais.
+
+### Tecnologias
+
+`Python` `TypeScript` `Linux` `Git`
 
 ### Autoria e propriedade intelectual
 
-Fundador e arquiteto: **Luiz Nascimento** — [@luizk4yos](https://github.com/luizk4yos).
+**Fundador e arquiteto:** Luiz Nascimento — [@luizk4yos](https://github.com/luizk4yos)
 
-Este repositório destina-se à apresentação institucional pública. Os projetos encontram-se em diferentes estágios de desenvolvimento e pesquisa; sua inclusão neste portfólio não implica disponibilidade comercial, certificação ou abertura de código.
+Este repositório é uma **apresentação institucional pública** do ecossistema KAYOS.  
+A presença de projetos e documentação aqui **não implica abertura de código, disponibilidade comercial ou licença de uso**.
 
-A publicação de documentação não implica concessão de licença sobre componentes proprietários. Direitos reservados, salvo indicação expressa em contrário.
+**Todos os direitos reservados, salvo indicação expressa em contrário.**
 
 ---
 
 ## English
 
-### Institutional overview
+### Institutional identity
 
-KAYOS Intelligence is an independent engineering and research initiative focused on integrated, auditable and governable computing systems.
+**KAYOS Intelligence** is an independent engineering and research initiative focused on building **integrated, auditable, governable and sovereign** computing systems.
 
-Its mission is to investigate and develop technologies that advance computational autonomy while preserving human oversight, security and technical accountability.
+Its purpose is to develop technology with controlled computational autonomy, human oversight, technical security and architectural accountability.
 
-### Ecosystem
+### Core domains
 
-| Project | Focus |
+- Governed artificial intelligence
+- Software engineering
+- Sovereign computing
+- Applied cryptography
+- Data infrastructure
+- Scientific and computational research
+
+### KAYOS ecosystem
+
+| Project | Purpose |
 | --- | --- |
-| KayosCode | Software engineering and development agents |
-| KayosQL | Data infrastructure and persistence |
-| KayosCrypto | Cryptography and computational trust |
-| KayosOS | Operating systems and computing infrastructure |
-| K4YOS | Artificial intelligence research and development |
-| KayosNet | Networks and distributed systems |
-| KayosEarth | Geospatial technology and information |
-
-The conceptual architecture encompasses intelligence and applications, governed execution, data infrastructure and security. Integration is guided by contracts, responsibility boundaries and verifiable evidence.
+| **KayosCode** | Software engineering and development agents |
+| **KayosQL** | Data persistence and infrastructure |
+| **KayosCrypto** | Cryptography, computational trust and authority |
+| **KayosOS** | Operating systems and computing infrastructure |
+| **K4YOS** | Artificial intelligence research and development |
+| **KayosNet** | Networks, communication and distributed systems |
+| **KayosEarth** | Geospatial technologies and territorial information |
 
 ### Engineering principles
 
-- Human oversight and controlled autonomy.
-- Security and privacy by design.
-- Modularity, interoperability and avoidance of unnecessary complexity.
-- Traceability, testing and evidence-based validation.
-- Computational sovereignty and control over data and infrastructure.
+- Human oversight and controlled autonomy
+- Security and privacy by design
+- Modularity and clear architectural boundaries
+- Verifiable evidence, testing and traceability
+- Sovereignty over data, execution and infrastructure
 
 ### Research and development
 
-Research areas include governed AI agents, software architecture, distributed systems, applied cryptography and mathematical and computational methods.
+KAYOS research areas include:
 
-Python, TypeScript, Linux and Git are among the technologies used across the ecosystem.
+- governed AI agents;
+- software architecture;
+- distributed systems;
+- applied cryptography;
+- mathematical and computational methods.
+
+### Technologies
+
+`Python` `TypeScript` `Linux` `Git`
 
 ### Authorship and intellectual property
 
-Founder and architect: **Luiz Nascimento** — [@luizk4yos](https://github.com/luizk4yos).
+**Founder and architect:** Luiz Nascimento — [@luizk4yos](https://github.com/luizk4yos)
 
-This repository serves as a public institutional overview. Projects are at different stages of research and development; inclusion does not imply commercial availability, certification or open-source status.
+This repository is a **public institutional overview** of the KAYOS ecosystem.  
+The presence of projects and documentation here **does not imply open-source availability, commercial availability or licensing rights**.
 
-Publication of documentation does not grant a license to proprietary components. All rights reserved unless explicitly stated otherwise.
-
----
-
-**KAYOS Intelligence**
+**All rights reserved unless explicitly stated otherwise.**
